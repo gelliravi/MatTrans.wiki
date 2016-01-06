@@ -1,4 +1,4 @@
-Welcome to the MatTrans wiki!
+Welcome to the MATTRANS - A MATLAB(R)/Simulink Power System Transient Stability Simulation Package
 
 --------------
  INTRODUCTION
